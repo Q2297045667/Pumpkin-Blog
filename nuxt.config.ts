@@ -14,6 +14,16 @@ export default defineNuxtConfig({
     vite: {
         plugins: [tailwindcss()],
     },
+    content: {
+        build: {
+            markdown: {
+                highlight: {
+                    theme: { default: "github-light", dark: "github-dark" },
+                    langs: ["diff", "rust", "toml", "json"],
+                },
+            },
+        },
+    },
     runtimeConfig: {
         public: {
             siteUrl: 'https://blog.pumpkinmc.org',
